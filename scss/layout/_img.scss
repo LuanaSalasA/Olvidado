@@ -1,0 +1,47 @@
+@use "../abstracts/vars" as vars;
+@use "../abstracts/media-queries" as mq;
+
+.main-logo{
+    align-items: center;
+    width: 60rem;
+
+    @include mq.respond-to(mq.$phone){
+        width: vars.$rem-500px;
+    }
+
+}
+
+.character-container{
+    display: flex;
+    justify-content: right;
+    @include mq.respond-to(mq.$phone){
+        justify-content: center;
+    }
+}
+
+.character {
+    width: vars.$rem-320px;
+}
+
+.character-box {
+    bottom: -30px;
+    left: 0;
+    width: 100px;
+}
+
+.drawing {
+    width: vars.$rem-500px;
+    height: vars.$rem-500px;
+
+    @include mq.respond-to(mq.$phone){
+        width: vars.$rem-320px;
+        height: auto;
+    }
+}
+
+.drawing2 {
+    width: vars.$rem-320px;
+    height: auto;
+    border-radius: vars.$rem-20px;
+}
+

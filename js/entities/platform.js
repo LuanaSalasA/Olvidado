@@ -1,0 +1,13 @@
+export default class Platform extends Phaser.Physics.Arcade.Sprite {
+    constructor(scene, x, y, platform) {
+        super(scene, x, y, platform);
+
+        scene.add.existing(this);
+        scene.physics.add.existing(this, true);
+
+    }
+
+    update() {
+               
+    }
+}

@@ -1,0 +1,24 @@
+@use "../abstracts/vars" as vars;
+
+
+.main-title{
+    font-size: vars.$rem-150px;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-white{
+    color: vars.$secondary-color;
+}
+
+.text-black{
+    color: vars.$primary-color;
+}
+
+
+
+
+
+

@@ -1,0 +1,20 @@
+@use "../abstracts/vars" as vars;
+@use "../abstracts/media-queries" as mq;
+
+.top-nav{
+    display: flex;
+    justify-content: center;
+}
+
+.premise-box {
+    border: vars.$rem-5px solid vars.$primary-color;
+    padding: vars.$rem-50px;
+    position: relative;
+    margin-top: vars.$rem-50px;
+    margin-bottom: vars.$rem-50px;
+    text-align: center;
+
+    @include mq.respond-to(mq.$phone){
+        width: 19rem;
+    }
+}

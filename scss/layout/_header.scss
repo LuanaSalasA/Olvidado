@@ -1,0 +1,18 @@
+@use "../abstracts/vars" as vars;
+//coloque aqui los fondos por que no se donde deben de estar
+.bg-main{
+    background: vars.$primary-color;
+}
+.bg-secondary{
+    background: vars.$secondary-color;
+}
+
+.bg-image{
+    background: url('/img/fondo.png') no-repeat center center;
+    background-size: cover;
+    flex-direction: column;
+}
+
+.bg-gray{
+    background-color: vars.$gray-color; 
+}

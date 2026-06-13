@@ -1,0 +1,67 @@
+@use "../abstracts/media-queries" as mq;
+.columns-container{
+    display: grid;
+    margin: auto;
+    grid-template-columns: repeat(auto-fit, minmax(12.8rem, 1fr));
+    gap: 1.5rem;
+    @include mq.respond-to(mq.$phone){
+        padding: 16rem !important;
+        justify-content: center;
+        grid-template-columns: none;
+    }
+}
+
+.columns-container2{
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(12.8rem, 1fr));
+    gap: 7.5rem;
+    @include mq.respond-to(mq.$phone){
+        justify-content: center;
+        grid-template-columns: none;
+    }
+}
+
+.padding-base{
+    padding: 5rem;
+    padding-right: 15rem;
+    padding-left: 15rem;
+
+    @include mq.respond-to(mq.$phone){
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+
+}
+
+.padding-base2{
+    padding: 5rem;
+    padding-right: 15rem;
+    padding-left: 15rem;
+    padding-bottom: 10rem;
+    @include mq.respond-to(mq.$phone){
+        padding-left: 16rem;
+        padding-right: 16rem;
+    }
+}
+
+.padding-final{
+    padding: 5rem;
+    padding-right: 15rem;
+    padding-left: 15rem;
+    padding-bottom: 10rem;
+    @include mq.respond-to(mq.$phone){
+        padding-left: 16rem;
+        padding-right: 16rem;
+        display: grid;
+        justify-content: center;
+    }
+}
+
+.padding-logo{
+    padding-right: 15rem;
+    padding-left: 15rem;
+    padding-top: 5rem;
+}
+
+

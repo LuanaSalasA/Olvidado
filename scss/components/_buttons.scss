@@ -1,0 +1,10 @@
+@use "../abstracts/vars" as vars;
+.btn-play {
+    background-color: vars.$button-color;
+    color: vars.$secondary-color;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    border-radius: 2.5rem;
+    font-weight: vars.$fw-bold;
+    font-size: vars.$rem-16px;
+}
